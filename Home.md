@@ -1,1 +1,1 @@
-Welcome to the hassconfig wiki!
+# AtomicPapa's Home Assistant Configuration
