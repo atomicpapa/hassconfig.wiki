@@ -2,8 +2,10 @@ This page contains links to the extended documentation needed for some Custom Co
 
 ## Custom Components
 [Home Assistant Community Store (HACS)](https://hacs.netlify.com/)
+[Custom Compact Header (CCH)](https://maykar.github.io/compact-custom-header/)
 
 ## Lovelace Cards
 
 ## Misc
 [YAML For NonProgrammers](http://thomasloven.com/blog/2018/08/YAML-For-Nonprogrammers/) by Thomas Loven
+[Ariela](http://ariela.surodev.com) - Android Client for Home Assistant
