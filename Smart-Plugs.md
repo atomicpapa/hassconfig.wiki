@@ -16,4 +16,4 @@ Next, I upgraded Tasmota in the Firmware Upgrade section
 
 and finally, in the Console enter ```setoption19 1``` for Home Assistant mqtt discovery to pick up the new sensor.
 
-A special THANKS to Will aka Tollbringer and Travis aka [DigiblurDIY](https://github.com/digiblur) for their help in setting this up.
+A special THANKS to Will aka [Tollbringer](https://github.com/SirRedZ) and Travis aka [DigiblurDIY](https://github.com/digiblur) for their help in setting this up.
